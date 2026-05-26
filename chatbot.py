@@ -21,7 +21,7 @@ def autocomplete(text):
     generated = result[0]["generated_text"]
 
     suggestion = generated[len(text):]
-//comment
+
     return suggestion.strip()
 
 app = gr.Interface(
